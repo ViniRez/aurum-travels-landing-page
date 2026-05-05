@@ -1,0 +1,15 @@
+/* Cores */
+:root {
+  --color-background-main: #fdfcfa;
+  --color-background-secondary: #f5f0e8;
+  --color-borders: #e8e0cc;
+}
+
+/* Cores Texo */
+:root {
+  --color-text-primary: #1a1612;
+  --color-text-secondary: #3d3530;
+  --color-text-tertiary: #8a7e74;
+  --color-highlight-main: #b8965a;
+  --color-highlight-secondary: #d4b07a;
+}
