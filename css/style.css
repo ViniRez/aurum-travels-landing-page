@@ -1,5 +1,91 @@
+@import url('./variables.css');
+
 body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+    background-color: var(--color-background-primary);
 }
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+header {
+  border-bottom: 1px solid var(--color-borders);
+}
+/* Header Inicio */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem;
+  font-family: Cormorant Garamond;
+  font-weight: 500;
+  letter-spacing: 0.01rem;
+  text-transform: uppercase;
+}
+
+.container img {
+  max-width: 300px;
+  margin-left: 3rem;
+}
+
+.navbar-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4rem;
+  font-size: 1.2rem;
+}
+
+.navbar-items a {
+  color: var(--color-text-secondary);
+  position: relative;
+}
+
+.navbar-items a:hover {
+  color: var(--color-highlight-main);
+  transition: .4s;
+}
+
+/* Pseudo Elemento Underline Navbar */
+.navbar-items a::after {
+  content: "";
+  position: absolute;
+  background-color: var(--color-highlight-main);
+  width: 0%;
+  height: 2px;
+  bottom: -1px;
+  left: 0;
+}
+
+/* Animação underline Navbar */
+.navbar-items a:hover::after {   
+  width: 100%;
+  transition: .4s;
+}
+
+.btn-navbar {
+  font-family: Cormorant Garamond;
+  background-color: transparent;
+  font-size: 1.2rem;
+  padding: 0.5rem 2rem;
+  color: var(--color-highlight-secondary);
+  margin-right: 3rem;
+  text-transform: uppercase;
+  border: 1px solid var(--color-highlight-secondary);
+  border-radius: 4px;
+}
+
+.btn-navbar:hover {
+  background-color: var(--color-highlight-main);
+  color: var(--color-highlight-tertiary);
+  transition: .4s;
+  cursor: pointer;
+}
+/* Header Fim */
