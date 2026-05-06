@@ -1,10 +1,10 @@
-@import url('./variables.css');
+@import url("./variables.css");
 
 body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-    background-color: var(--color-background-primary);
+  background-color: var(--color-background-primary);
 }
 
 li {
@@ -28,11 +28,12 @@ header {
   font-weight: 500;
   letter-spacing: 0.01rem;
   text-transform: uppercase;
+  flex-wrap: wrap;
+  margin: 0 4rem;
 }
 
 .container img {
   max-width: 300px;
-  margin-left: 3rem;
 }
 
 .navbar-items {
@@ -46,11 +47,12 @@ header {
 .navbar-items a {
   color: var(--color-text-secondary);
   position: relative;
+  transition: 0.4s;
 }
 
 .navbar-items a:hover {
   color: var(--color-highlight-main);
-  transition: .4s;
+  transition: 0.4s;
 }
 
 /* Pseudo Elemento Underline Navbar */
@@ -65,18 +67,17 @@ header {
 }
 
 /* Animação underline Navbar */
-.navbar-items a:hover::after {   
+.navbar-items a:hover::after {
   width: 100%;
-  transition: .4s;
+  transition: 0.4s;
 }
 
 .btn-navbar {
   font-family: Cormorant Garamond;
   background-color: transparent;
   font-size: 1.2rem;
-  padding: 0.5rem 2rem;
+  padding: 0.8rem 2.2rem;
   color: var(--color-highlight-secondary);
-  margin-right: 3rem;
   text-transform: uppercase;
   border: 1px solid var(--color-highlight-secondary);
   border-radius: 4px;
@@ -85,7 +86,120 @@ header {
 .btn-navbar:hover {
   background-color: var(--color-highlight-main);
   color: var(--color-highlight-tertiary);
-  transition: .4s;
+  transition: 0.4s;
   cursor: pointer;
 }
 /* Header Fim */
+
+/* Hero Inicio */
+.section-hero {
+  border-bottom: 1px solid var(--color-borders);
+  overflow: hidden;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 4rem;
+  padding: 0 1.5rem;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  flex-wrap: wrap;
+}
+
+.hero img {
+  width: 600px;
+  object-fit: cover;
+  height: 800px;
+  display: block;
+  align-self: stretch;
+}
+
+.hero-text h1 {
+  font-size: 4rem;
+  color: var(--color-text-primary);
+  font-family: Cormorant Garamond;
+  font-weight: 300;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  padding-bottom: 1rem;
+  font-family: DM Sans;
+  font-weight: 300;
+  color: var(--color-text-secondary);
+  letter-spacing: 0.03em;
+}
+
+.hero-badge {
+  color: var(--color-highlight-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.7rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-buttons button {
+  text-transform: uppercase;
+  font-size: 1.1rem;
+  padding: 1rem 2rem;
+  background-color: var(--color-text-primary);
+  color: var(--color-background-main);
+  border: none;
+  letter-spacing: 0.1rem;
+  font-family: DM Sans;
+  font-weight: 300;
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.hero-buttons button:hover {
+  background-color: var(--color-highlight-main);
+  transition: 0.4s;
+}
+
+.hero-buttons a {
+  color: var(--color-text-primary);
+  letter-spacing: 0.1rem;
+  font-family: DM Sans;
+  position: relative;
+}
+
+.hero-buttons a:hover {
+  color: var(--color-highlight-main);
+  transition: .4s;
+}
+
+/* Animação de troca de cor no underline */
+.hero-buttons a:hover::after {
+  background-color: var(--color-highlight-main);
+  transition: .4s;
+}
+
+/* Decoration Underline */
+.hero-buttons a::after {
+  content: "";
+  position: absolute;
+  background-color: var(--color-text-primary);
+  width: 100%;
+  height: 1px;
+  bottom: -8px;
+  left: 0;
+}
+
+.highlight {
+  color: var(--color-highlight-main);
+  font-family: Cormorant Garamond;
+  font-weight: 400;
+}
+/* Hero Fim */
