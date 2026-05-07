@@ -108,7 +108,7 @@ header {
 .hero-text {
   display: flex;
   flex-direction: column;
-  width: 500px;
+  width: 600px;
   flex-wrap: wrap;
 }
 
@@ -128,19 +128,19 @@ header {
 }
 
 .hero-text p {
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   padding-bottom: 1rem;
   font-family: DM Sans;
   font-weight: 300;
-  color: var(--color-text-secondary);
-  letter-spacing: 0.03em;
+  color: var(--color-text-tertiary);
+  letter-spacing: 0.02em;
 }
 
 .hero-badge {
   color: var(--color-highlight-secondary);
   text-transform: uppercase;
   letter-spacing: 0.2em;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
 }
 
 .hero-buttons {
@@ -177,13 +177,13 @@ header {
 
 .hero-buttons a:hover {
   color: var(--color-highlight-main);
-  transition: .4s;
+  transition: 0.4s;
 }
 
 /* Animação de troca de cor no underline */
 .hero-buttons a:hover::after {
   background-color: var(--color-highlight-main);
-  transition: .4s;
+  transition: 0.4s;
 }
 
 /* Decoration Underline */
@@ -203,3 +203,39 @@ header {
   font-weight: 400;
 }
 /* Hero Fim */
+
+/* Inicio Section Info Extras */
+.hero-extra-info {
+  background-color: var(--color-background-secondary);
+  border-bottom: 1px solid var(--color-borders);
+}
+
+.extra-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  flex-wrap: wrap;
+}
+
+.info {
+  margin: 0 4rem;
+}
+
+.info h2, .info p {
+  font-family: Cormorant Garamond;
+  text-transform: uppercase;
+  font-weight: 300;
+}
+
+.info h2 {
+  font-size: 3.5rem;
+  color: var(--color-text-primary)
+}
+
+.info p {
+  color: var(--color-text-tertiary);
+  font-size: 0.9rem;
+  letter-spacing: 0.01rem;
+}
+/* Section Info Extras Fim */
