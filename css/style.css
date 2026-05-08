@@ -244,7 +244,6 @@ header {
 /* Section Destinos Inicio */
 .section-destinos {
   padding: 1.5rem;
-  /* margin: 0 4rem; */
   border-bottom: 1px solid var(--color-borders);
 }
 
@@ -293,7 +292,6 @@ header {
   height: 600px;
   overflow: hidden;
   margin: 0 4rem 2rem 4rem;
-  
 }
 
 .destino-card img {
@@ -331,4 +329,100 @@ footer {
   padding: 2rem 0;
   background-color: var(--color-background-secondary);
   color: var(--color-text-primary);
+}
+
+@media (width <= 1370px) {
+  .container img {
+    width: 200px;
+  }
+
+  .navbar-items {
+    display: none;
+  }
+}
+
+@media (width <= 1240px) {
+  .btn-navbar {
+    font-size: 1.1rem;
+    padding: 1rem;
+  }
+
+  .hero {
+    flex-direction: column;
+    margin: 0;
+
+  }
+
+  .hero img {
+    display: none;
+  }
+
+  .hero-text {
+    text-align: center;
+    margin: 2rem 0 2rem 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .hero-buttons {
+    font-size: 0.9rem;
+    letter-spacing: 0.01rem;
+    justify-content: center;
+  }
+
+  .hero-buttons button {
+    font-size: 0.9rem;
+    letter-spacing: 0.01rem;
+  }
+
+  .destinos-img {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  .destino-destaque {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+
+  .destino-card {
+    aspect-ratio: 16/9;
+  }
+}
+
+@media (width <= 768px) {
+  .navbar-items {
+    display: none;
+  }
+
+  .btn-navbar {
+    display: none;
+  }
+
+  .hero-text  {
+    width: auto;
+  }
+  .extra-info {
+    display: flex;
+    flex-direction: column;
+    /* gap: 0.1rem; */
+  }
+
+  .destinos-img {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+  }
+
+  .destinos-img img {
+    display: block;
+  }
+
+  footer {
+    font-size: 0.7rem;
+  }
 }
