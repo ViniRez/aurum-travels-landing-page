@@ -2,22 +2,32 @@
 
 Landing page de uma agência de viagens de luxo, desenvolvida com HTML e CSS puro.
 
+---
+
 ## 🔗 Deploy
-[Visualizar projeto](link do github pages aqui)
+https://vinirez.github.io/aurum-travels-landing-page/
+
+---
 
 ## 🖥️ Preview
-(print ou gif do projeto)
+![Preview](assets/aurum-traves-preview.png)
+
+---
 
 ## 🛠️ Tecnologias
 - HTML5
 - CSS3
 - Google Fonts (Cormorant Garamond + DM Sans)
 
+---
+
 ## 📄 Seções
 - Hero
 - Estatísticas
 - Destinos em destaque
 - Footer
+
+---
 
 ## 📱 Responsivo
 Desenvolvido com foco em responsividade, adaptado para mobile, tablet e desktop.
